@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**2846-AAA/2846-AAA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F8EF7,100:3ECFCF&height=200&section=header&text=Anuja%20Dhamdhere&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20RPA%20Automation%20%7C%20Full%20Stack&descAlignY=58&descSize=18" width="100%"/>
 
@@ -153,10 +144,3 @@ Role-based enterprise portal (Admin/Employee) built with FastAPI. Automated task
 *"Automating the boring stuff, one workflow at a time."*
 
 </div>
-
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
